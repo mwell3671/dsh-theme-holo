@@ -1,5 +1,15 @@
 # 更新记录
 
+## 1.0.19 — 2026-12-22
+
+### 独立 fork 身份
+
+- 包名改为 `dsh-theme-holo-mwell3671`，与上游 npm 包 `dsh-theme-holo` 区分；版本号升到 `1.0.19`。GitHub 仓库仍是 `1015677515/dsh-theme-holo` 的 fork，出处和署名保留。
+- `package.json`：`repository`、`homepage`、`bugs` 指向 `mwell3671/dsh-theme-holo`；原作者 `1015677515` 保留在 `author`，`holoiallo` 保留在 `contributors`，新增 `mwell3671` 为 fork 维护者；`LICENSE` 与 `NOTICE.md` 原样保留，素材授权范围不变。
+- `cordis.patch.yml` 的 bundle 行名，以及 `client.js` 的模块 id、插件详情页顶部横幅选择器、`plugins.bundle.config` / `plugins.row.config` 槽位键和注入样式标签标识，一并改为新包名；设置卡片的 ★ Star 指向本 fork。
+- 内部持久化标识不改：`localStorage` 的 `dsh-theme-holo.*` 键、事件名、IndexedDB 名、头像目录 `~/.dsh-theme-holo/avatars` 与 User-Agent 保持原样，已有设置不会因为改名丢失。
+- `README.md`（中英文）与 `INSTALL.md` 的安装源、本地 link 名称、目录链接名和反馈链接改指向本 fork。
+
 ## 1.0.18 — 2026-12-18
 
 ### 精简

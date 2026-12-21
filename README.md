@@ -2,6 +2,8 @@
 
 # dsh-theme-holo
 
+> **独立维护的 fork**：本仓库是 [mwell3671/dsh-theme-holo](https://github.com/mwell3671/dsh-theme-holo)，由 mwell3671 从上游 [1015677515/dsh-theme-holo](https://github.com/1015677515/dsh-theme-holo) 分叉并继续维护，安装包名为 `dsh-theme-holo-mwell3671`。原作者 1015677515 与 holoiallo 的署名、MIT 版权声明和 [NOTICE.md](NOTICE.md) 均保留；相对上游的改动见 [CUSTOMIZATIONS.md](CUSTOMIZATIONS.md)，素材授权范围不变。
+
 > 《狼与香辛料》赫萝主题 —— 给 DeepSeek Harness Web GUI 的一层暖纸皮肤。
 
 羊皮纸底色、麦金强调色、一段 12 秒实时渲染的开场动画、趴在输入框边偷看的她、
@@ -9,9 +11,9 @@
 以及只在你开始页亮着的右栏待机画面。
 
 ![license](https://img.shields.io/badge/license-MIT-c8a04a)
-![version](https://img.shields.io/badge/version-1.0.11-c8a04a)
+![version](https://img.shields.io/badge/version-1.0.19-c8a04a)
 ![node](https://img.shields.io/badge/node-%3E%3D22-c8a04a)
-![dsh](https://img.shields.io/badge/DSH-0.2.0--rc.1%20~%200.2.x-c8a04a)
+![dsh](https://img.shields.io/badge/DSH-0.3.0--rc.2%2B-c8a04a)
 ![platform](https://img.shields.io/badge/DSH-Web%20GUI-c8a04a)
 
 ---
@@ -168,10 +170,10 @@
 最短的一条路——在 DSH 里打开 `设置 → 插件 → 添加插件`，填入：
 
 ```
-github:1015677515/dsh-theme-holo
+github:mwell3671/dsh-theme-holo
 ```
 
-点安装，等它下载完，**立即启用**，然后重启 DSH。
+点安装，等它下载完，**立即启用**，然后重启 DSH。（本 fork 的安装包名是 `dsh-theme-holo-mwell3671`。）
 
 > **【未验证】** 这条 `github:` 路径没有在隔离环境里逐步实测过。若解析失败
 > （提示找不到包、或装完不出现在列表里），改用下面这条一定可用的本地安装。
@@ -668,7 +670,7 @@ Release 里的 `tavern-assets.tar.gz`（4.91 MB，62 个文件）。用 tar.gz �
 点「开启黑夜模式」即可。
 
 **卡片最上面是一颗「★ Star」。** 它不做任何写入，只在新标签页里打开本插件的 GitHub 仓库
-（`https://github.com/1015677515/dsh-theme-holo`，带 `rel="noopener noreferrer"`）。
+（`https://github.com/mwell3671/dsh-theme-holo`，带 `rel="noopener noreferrer"`）。
 字与星是主题的麦金色（浅色 `#A2701F` / 深色 `#E3B86A`）。点星本身是 GitHub 侧的动作，
 由你在自己的会话里完成——插件不持有任何 GitHub 凭据，也不该为了一个按钮去持有。
 
@@ -866,7 +868,7 @@ Node 的 `readFileSync(..., 'utf8')` **不会**去掉 BOM，于是 `JSON.parse` 
 **Q：装好了但完全没变化？**
 
 检查三件事：① profile 的 `package.json` 里 `dependencies` 和 `bundles` 两处都加了吗；
-② `node_modules\dsh-theme-holo` 这个 junction 建了吗、指向对不对；
+② `node_modules\dsh-theme-holo-mwell3671` 这个 junction 建了吗、指向对不对；
 ③ 刷新过页面吗（浏览器半随页面加载，不随进程启动），以及 Console 里
 `document.documentElement.dataset.holoClient` 有没有值。
 
@@ -1073,13 +1075,15 @@ DSH 的插件加载是全有或全无的，为一条装饰性路由把整个客�
 - [INSTALL.md](INSTALL.md) —— 三种安装方式、自检、卸载、故障排查
 - [CHANGELOG.md](CHANGELOG.md) —— 逐版本更新记录
 - [NOTICE.md](NOTICE.md) —— 素材适用范围说明
-- [Issues](https://github.com/1015677515/dsh-theme-holo/issues) —— 问题反馈
-- [Releases](https://github.com/1015677515/dsh-theme-holo/releases) —— 发行版下载
+- [Issues](https://github.com/mwell3671/dsh-theme-holo/issues) —— 问题反馈
+- [Releases](https://github.com/mwell3671/dsh-theme-holo/releases) —— 发行版下载
 
 
 ---
 
 ## English
+
+> **Independently maintained fork.** This repository is [mwell3671/dsh-theme-holo](https://github.com/mwell3671/dsh-theme-holo), forked from [1015677515/dsh-theme-holo](https://github.com/1015677515/dsh-theme-holo) and maintained by mwell3671 under the package name `dsh-theme-holo-mwell3671`. The original credits to 1015677515 and holoiallo, the MIT copyright notice and [NOTICE.md](NOTICE.md) are preserved. Fork-specific changes are listed in [CUSTOMIZATIONS.md](CUSTOMIZATIONS.md); the asset licensing scope is unchanged.
 
 > **A Holo (Spice and Wolf) theme for the DeepSeek Harness Web GUI.**
 > Parchment background, wheat-gold accents, a 12-second real-time intro animation,
@@ -1188,10 +1192,10 @@ stage; the right half is a 2D live portrait of Holo telling the story.
 In DSH, open `Settings → Plugins → Add plugin` and enter:
 
 ```
-github:1015677515/dsh-theme-holo
+github:mwell3671/dsh-theme-holo
 ```
 
-Install, click **Enable now**, then restart DSH.
+Install, click **Enable now**, then restart DSH. (This fork's package name is `dsh-theme-holo-mwell3671`.)
 
 > **Not verified**: the `github:` shorthand has not been tested step by step in an
 > isolated environment. If it fails to resolve, use the local install method below.
@@ -1218,5 +1222,5 @@ the assets — see [NOTICE.md](NOTICE.md) for details.
 
 - [INSTALL.md](INSTALL.md) — install methods, self-check, uninstall, troubleshooting
 - [CHANGELOG.md](CHANGELOG.md) — version history
-- [Issues](https://github.com/1015677515/dsh-theme-holo/issues) — bug reports
-- [Releases](https://github.com/1015677515/dsh-theme-holo/releases) — downloads
+- [Issues](https://github.com/mwell3671/dsh-theme-holo/issues) — bug reports
+- [Releases](https://github.com/mwell3671/dsh-theme-holo/releases) — downloads

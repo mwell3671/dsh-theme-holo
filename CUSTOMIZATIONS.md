@@ -4,6 +4,8 @@
 基线：上游 tag `v1.0.11`（commit `8870a7d`）。
 除下面列出的改动外，其余代码、素材与上游一致。
 
+> **独立包身份（v1.0.19 起）**：安装包名为 `dsh-theme-holo-mwell3671`，`package.json` 的仓库、主页与 issue 地址指向本 fork；原作者 `1015677515` 仍是 `author`，`holoiallo` 仍在 `contributors`，并新增 `mwell3671` 为 fork 维护者。`LICENSE`、`NOTICE.md` 与素材授权范围均未改动。插件运行时内部使用的 `localStorage`、IndexedDB、事件名和头像目录仍沿用 `dsh-theme-holo` 命名空间，以保留已有设置。
+
 ## 1. DSH 0.3.0-rc.2 / rc.3 升级兼容
 
 | 文件 | 改动 |

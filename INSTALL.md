@@ -1,4 +1,6 @@
-# 安装 dsh-theme-holo
+# 安装 dsh-theme-holo-mwell3671
+
+> 这是 mwell3671 独立维护的 fork，包名为 `dsh-theme-holo-mwell3671`，仓库为 `mwell3671/dsh-theme-holo`；原作者 1015677515 与 holoiallo 的署名、MIT 许可与 `NOTICE.md` 均保留。
 
 三种方式，按推荐顺序排列。装完都要**重启 DSH**。
 
@@ -27,10 +29,10 @@ DSH 的插件管理器接受 Git 地址。打开：
 填入：
 
 ```
-github:1015677515/dsh-theme-holo
+github:mwell3671/dsh-theme-holo
 ```
 
-点安装，等它下载完，然后**立即启用**，再重启 DSH。
+点安装，等它下载完，然后**立即启用**，再重启 DSH。装好后插件名显示为 `dsh-theme-holo-mwell3671`。
 
 > **【未验证】** 这条 `github:` 路径没有在隔离环境里逐步实测过。如果你的 DSH
 > 版本解析失败（提示找不到包、或下载后不显示在列表里），请直接用下面的方式二。
@@ -45,7 +47,7 @@ github:1015677515/dsh-theme-holo
 **第 1 步**，把仓库下载到本地任意目录（下称 `<插件目录>`）。
 
 ```cmd
-git clone https://github.com/1015677515/dsh-theme-holo.git "A:\你的路径\dsh-theme-holo"
+git clone https://github.com/mwell3671/dsh-theme-holo.git "A:\你的路径\dsh-theme-holo"
 ```
 
 **第 2 步**，打开 profile 的 `package.json`：
@@ -59,12 +61,12 @@ git clone https://github.com/1015677515/dsh-theme-holo.git "A:\你的路径\dsh-
 ```jsonc
 {
   "dependencies": {
-    "dsh-theme-holo": "link:A:/你的路径/dsh-theme-holo"
+    "dsh-theme-holo-mwell3671": "link:A:/你的路径/dsh-theme-holo"
   },
   "dsh": {
     "profile": {
       "bundles": [
-        "dsh-theme-holo"
+        "dsh-theme-holo-mwell3671"
       ]
     }
   }
@@ -79,13 +81,13 @@ git clone https://github.com/1015677515/dsh-theme-holo.git "A:\你的路径\dsh-
 Windows（管理员 PowerShell 或 cmd）：
 
 ```cmd
-mklink /J "%USERPROFILE%\.dsh\profiles\desktop\node_modules\dsh-theme-holo" "<插件目录>"
+mklink /J "%USERPROFILE%\.dsh\profiles\desktop\node_modules\dsh-theme-holo-mwell3671" "<插件目录>"
 ```
 
 Linux / macOS：
 
 ```bash
-ln -s "<插件目录>" ~/.dsh/profiles/desktop/node_modules/dsh-theme-holo
+ln -s "<插件目录>" ~/.dsh/profiles/desktop/node_modules/dsh-theme-holo-mwell3671
 ```
 
 **第 4 步**，重启 DSH。
@@ -114,7 +116,7 @@ ln -s "<插件目录>" ~/.dsh/profiles/desktop/node_modules/dsh-theme-holo
 
 ## 自检：确认装对了
 
-打开「设置 → 插件」，应能看到 `dsh-theme-holo`，版本号与
+打开「设置 → 插件」，应能看到 `dsh-theme-holo-mwell3671`，版本号与
 [`package.json`](package.json) 一致，描述是中文。
 
 再进插件详情页，应看到：
@@ -125,7 +127,7 @@ ln -s "<插件目录>" ~/.dsh/profiles/desktop/node_modules/dsh-theme-holo
 两处都在，说明宿主半与浏览器半都加载成功。
 
 如果只有版本号、没有设置区，通常是 `cordis.patch.yml` 没被读到——
-检查 profile 的 `dsh.profile.bundles` 里有没有 `dsh-theme-holo`。
+检查 profile 的 `dsh.profile.bundles` 里有没有 `dsh-theme-holo-mwell3671`。
 
 如果出现的是默认蓝色图标而不是赫萝图标，检查 `package.json` 的
 `icon` 字段是否指向 `assets/icon.jpg`。
@@ -142,6 +144,7 @@ ln -s "<插件目录>" ~/.dsh/profiles/desktop/node_modules/dsh-theme-holo
 目录本身和 junction 可以留着（下次启用只需把两行加回来），也可以一并删掉。
 
 **注意**：插件写过的 `localStorage` 键（探头位置、开关状态等）不会自动清除。
+这些存储键沿用原来的 `dsh-theme-holo.` 命名空间（不是包名），所以从上游版本换过来时已有设置仍然保留。
 要彻底清干净，在浏览器控制台执行：
 
 ```js
@@ -170,7 +173,7 @@ Object.keys(localStorage)
 
 **装完没有任何变化？**
 
-按 F12 打开控制台，看有没有 `[dsh-theme-holo]` 开头的报错。没有报错但也没效果，
+按 F12 打开控制台，看有没有 `dsh-theme-holo-mwell3671` 相关的报错。没有报错但也没效果，
 多半是 `bundles` 没登记——重启一次通常解决。
 
 **开场动画每次都播，很烦？**
@@ -188,4 +191,4 @@ Object.keys(localStorage)
 
 ---
 
-[← 返回 README](README.md) · [更新记录](CHANGELOG.md) · [问题反馈](https://github.com/1015677515/dsh-theme-holo/issues)
+[← 返回 README](README.md) · [更新记录](CHANGELOG.md) · [问题反馈](https://github.com/mwell3671/dsh-theme-holo/issues)

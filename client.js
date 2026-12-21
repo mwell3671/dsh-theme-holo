@@ -11,7 +11,7 @@
 // of being inlined as base64.
 
 window.__ModuleLoader__.load({
-  id: 'dsh-theme-holo',
+  id: 'dsh-theme-holo-mwell3671',
   factory(require) {
     /** Alias tokens of the light palette, as CSS custom properties. */
     const PALETTE = {
@@ -976,7 +976,7 @@ html[data-holo-peek="off"] #holo-peek-fx { display: none !important; }
    failure happened). The 75% field and 50% edges are baked into the WebP's
    alpha channel: a CSS opacity fades the entire element, and a background
    image carries no opacity knob of its own. */
-[data-plugin-detail="dsh-theme-holo"]::before {
+[data-plugin-detail="dsh-theme-holo-mwell3671"]::before {
   content: "";
   display: block;
   flex: none;
@@ -7042,7 +7042,7 @@ function render(t) {
      * 指向**本插件自己**的仓库：按钮文案是「给本插件点 Star」，而它长在赫萝的
      * 设置卡片里。不是别的插件的仓库。
      */
-    const HOLO_REPO_URL = 'https://github.com/1015677515/dsh-theme-holo'
+    const HOLO_REPO_URL = 'https://github.com/mwell3671/dsh-theme-holo'
 
     function createLinkCard(React) {
       const h = React.createElement
@@ -8406,8 +8406,8 @@ function render(t) {
         ctx.effect(() => {
           if (typeof document === 'undefined') return () => {}
           const tag = document.createElement('style')
-          tag.dataset.plugin = 'dsh-theme-holo'
-          tag.dataset.pluginCss = 'dsh-theme-holo/theme.css'
+          tag.dataset.plugin = 'dsh-theme-holo-mwell3671'
+          tag.dataset.pluginCss = 'dsh-theme-holo-mwell3671/theme.css'
           tag.textContent = STYLE
           document.head.appendChild(tag)
           return () => {
@@ -8727,7 +8727,7 @@ function render(t) {
             // same card is still reachable from the component row.
             sctx.slots.inject('plugins.bundle.config', () => sctx.slots.register({
               name: 'plugins.bundle.config',
-              key: 'dsh-theme-holo',
+              key: 'dsh-theme-holo-mwell3671',
             }, (props) => React.createElement(LinkCard, props)))
             // 「写字板」按钮：与 ErrorNotes 的「提示词 / 错误库」同一个 slot，
             // order 20 < 它的 30 → 排在「提示词」左边。
@@ -8739,7 +8739,7 @@ function render(t) {
             }, PlannerButton))
             sctx.slots.inject('plugins.row.config', () => sctx.slots.register({
               name: 'plugins.row.config',
-              key: 'dsh-theme-holo#theme-holo',
+              key: 'dsh-theme-holo-mwell3671#theme-holo',
             }, (props) => {
               if (props && props.view === 'summary') return '联动与开场动画'
               return React.createElement(LinkCard, props)
